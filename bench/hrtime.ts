@@ -14,10 +14,9 @@
  * limitations under the License.
  */
 
-import isomCrypto from 'node-webcrypto-shim'
-import { p256 } from '../src/curves/instances.js'
+import './mockCrypto.js'
 
-global.crypto = isomCrypto
+import { p256 } from '../src/curves/instances.js'
 
 const NS_PER_SEC = 1e9,
     k = p256.randomScalar()
